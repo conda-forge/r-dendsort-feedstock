@@ -4,7 +4,7 @@
 
 package:
   name: r-dendsort
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -13,7 +13,7 @@ source:
   sha256: a2951a097e25526c16025c549a330140dd71612fd0d5d6577c13661e0ef14767
 
 build:
-  number: 4
+  number: 5
   noarch: generic
   rpaths:
     - lib/R/lib/
